@@ -1,6 +1,6 @@
 package teluskoclassjava;
 
-abstract class A {
+abstract class S {
     abstract public void show();
 
     abstract public void config();

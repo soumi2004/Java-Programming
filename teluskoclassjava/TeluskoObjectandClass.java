@@ -2,7 +2,7 @@ package teluskoclassjava;
 
 import java.util.Scanner;
 
-class Calc { // class
+class Cal { // class
 
     public int add(int n1, int n2) // method
     {
@@ -18,7 +18,7 @@ public class TeluskoObjectandClass {
         int num1 = sc.nextInt();
         int num2 = sc.nextInt();
 
-        Calc calc = new Calc(); // object
+        Cal calc = new Cal(); // object
 
         int result = calc.add(num1, num2); // method call
 
