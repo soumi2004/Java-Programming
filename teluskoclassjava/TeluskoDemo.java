@@ -2,36 +2,36 @@ package teluskoclassjava;
 
 class Launch {
     public void abc() {
-        A obj = new A();
-        System.out.println(obj.marks);
+        DemoAb obj = new DemoAb();
+        System.out.println(obj.Marks);
     }
 }
 
-class A {
-    protected int marks = 50;
+class DemoAb {
+    protected int Marks = 50;
 
     public void show() {
 
     }
 }
 
-class B {
+class DemoBc {
     int marks;
 }
 
-class C extends A {
+class C extends DemoAb {
     public void abc() {
-        System.out.println(marks);
+        System.out.println(Marks);
     }
 }
 
 public class TeluskoDemo {
     public static void main(String[] args) {
-        A obj = new A();
-        System.out.println(obj.marks);
+        DemoAb obj = new DemoAb();
+        System.out.println(obj.Marks);
         obj.show();
 
-        B obj1 = new B();
+        DemoBc obj1 = new DemoBc();
         System.out.println(obj1.marks);
     }
 }

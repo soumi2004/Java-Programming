@@ -1,6 +1,6 @@
 package teluskoclassjava;
 
-class A {
+class Parent {
     public void show() {
         System.out.println("in A show");
     }
@@ -10,7 +10,7 @@ class A {
     }
 }
 
-class B extends A {
+class Child extends Parent {
     public void show1() {
         System.out.println("in B Show");
     }
@@ -18,7 +18,7 @@ class B extends A {
 
 public class TeluskoMethodOverriding {
     public static void main(String[] args) {
-        A obj = new A();
+        Parent obj = new Parent();
         obj.show();
         obj.config();
     }
